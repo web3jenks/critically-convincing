@@ -1,0 +1,4 @@
+interface:
+  display_name: "Critically Convincing"
+  short_description: "Test claims, weigh evidence and make a fair case"
+  default_prompt: "Use $critically-convincing to test my argument and write the strongest case the evidence supports."
