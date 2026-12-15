@@ -29,7 +29,7 @@ The checker searches membership regions. The [test](check.py) independently tran
 
 The test verifies all 55 screen IDs and their next, previous and restart destinations, four study links against the bibliography, the 55-page phone PDF, the 44-page full PDF and EPUB archive and XML integrity. The phone book and fastbook are two formats of the same abridgement.
 
-The [audiobook](https://github.com/web3jenks/critically-convincing/releases/tag/audio-v1) uses AI-generated Cedar narration. Production checks included automated transcript comparison, repairs to missing lines, full decoding and 14 chapter markers in both files. The checksums here identify the release files. These audio checks are separate from the Python test.
+The separate audiobook uses AI-generated Cedar narration. Production checks included automated transcript comparison, repairs to missing lines, full decoding and 14 chapter markers in both files. These audio checks are separate from the Python test.
 
 ## Remaining manual checks
 

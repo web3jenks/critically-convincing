@@ -2,12 +2,11 @@
 
 A portable [Agent Skill](https://agentskills.io/specification) for turning a claim into a decision you can defend. Adapted from *Critically Convencing*, a short book on logic, metacognition and persuasion in the age of AI.
 
-## Read, listen or audit
+## Read or audit
 
 - [Swipe through the phone book](https://web3jenks.github.io/critically-convincing/) or [open the fastbook PDF](books/fastbook.pdf). Both contain the same 55 short pages.
 - Read the complete first edition in [PDF](books/full-book.pdf) or [EPUB](books/full-book.epub). The cover retains the original spelling *Critically Convencing*.
-- [Download the audiobook in MP3 or M4B](https://github.com/web3jenks/critically-convincing/releases/tag/audio-v1). AI-generated narration, 14 chapters, 1 h 10 min 44 s.
-- [Read the audit](audit/README.md), [inspect the tests](audit/check.py) or [check the audio hashes](audit/audio.sha256).
+- [Read the audit](audit/README.md) or [inspect the tests](audit/check.py).
 - [Install the skill](#install) or [browse the 33 annotated sources](skills/critically-convincing/references/research.md).
 
 > **Try it**  
